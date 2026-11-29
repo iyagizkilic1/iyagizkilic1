@@ -26,21 +26,21 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://store.steampowered.com/app/4162090/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/4162090/header.jpg" width="100%" /></a><br>
+      <a href="https://store.steampowered.com/app/4162090/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162090/73acaffe8f1343dc93ea4e2156d6dd79edc5bd9e/header.jpg" width="100%" /></a><br>
       <b>DragonFire: Defense</b> · <i>Solo</i><br><sub>Idle tower-defense / auto-battler</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://store.steampowered.com/app/3817640/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/3817640/header.jpg" width="100%" /></a><br>
+      <a href="https://store.steampowered.com/app/3817640/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3817640/4a485bbdaadd02060e5ceeb214c68f6ab263c486/header.jpg" width="100%" /></a><br>
       <b>King Charles: Rise of the Alpha</b><br><sub>Action roguelike / bullet hell</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://store.steampowered.com/app/3957780/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/3957780/header.jpg" width="100%" /></a><br>
+      <a href="https://store.steampowered.com/app/3957780/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957780/7d06741fe137f53b4a63d5cbffe43c2992611475/header.jpg" width="100%" /></a><br>
       <b>Teddy Horses</b><br><sub>Cozy racing simulation</sub>
     </td>
     <td align="center">
-      <a href="https://store.steampowered.com/app/3694270/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/3694270/header.jpg" width="100%" /></a><br>
+      <a href="https://store.steampowered.com/app/3694270/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694270/03e6d5ac4f5e692835137d511370fb2df2ad5cd4/header.jpg" width="100%" /></a><br>
       <b>Chasing Her Light</b><br><sub>Survival adventure</sub>
     </td>
   </tr>
@@ -48,13 +48,30 @@
 
 ### ⏳ Coming soon on Steam
 
-| Game | Genre |
-|---|---|
-| [Spirits: Wake Up!](https://store.steampowered.com/app/5284970/) | Multiplayer horror |
-| [Pay or Die: Cartel Simulator](https://store.steampowered.com/app/5283490/) | Simulation / action |
-| [Oceanarium Fishing](https://store.steampowered.com/app/4241310/) | Co-op horror fishing |
-| [Idle Slot Machine](https://store.steampowered.com/app/4511810/) | Idle management |
-| Eat First | Multiplayer party game |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://store.steampowered.com/app/5284970/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284970/262e8f3d09795ba060e053be293e81c1e8b16645/header.jpg" width="100%" /></a><br>
+      <b>Spirits: Wake Up!</b><br><sub>Multiplayer horror</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://store.steampowered.com/app/5283490/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283490/637ce9674d4279b7663e19e366e7a9e7347d91be/header.jpg" width="100%" /></a><br>
+      <b>Pay or Die: Cartel Simulator</b><br><sub>Simulation / action</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://store.steampowered.com/app/4241310/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241310/d51798a11b627b76c42fc6f01d8a645b650ad5d1/header.jpg" width="100%" /></a><br>
+      <b>Oceanarium Fishing</b><br><sub>Co-op horror fishing</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://store.steampowered.com/app/4511810/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4511810/11abb46a1f3b9ef9d669af4a32b07ce87f0f7163/header.jpg" width="100%" /></a><br>
+      <b>Idle Slot Machine</b><br><sub>Idle management</sub>
+    </td>
+  </tr>
+</table>
+
+Also coming soon: **Eat First** (multiplayer party game)
 
 ### 🛠️ In development
 
@@ -62,7 +79,7 @@
 
 ---
 
-### 🧰 Tech
+### 🧰 Tech stack
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
@@ -75,3 +92,13 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
 </p>
+
+---
+
+### 👾 Contribution Pac-Man
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iyagizkilic1/iyagizkilic1/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iyagizkilic1/iyagizkilic1/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/iyagizkilic1/iyagizkilic1/output/pacman-contribution-graph.svg">
+</picture>
