@@ -27,7 +27,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://store.steampowered.com/app/4162090/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162090/73acaffe8f1343dc93ea4e2156d6dd79edc5bd9e/header.jpg" width="100%" /></a><br>
-      <b>DragonFire: Defense</b> · <i>Solo</i><br><sub>Idle tower-defense / auto-battler</sub>
+      <b>DragonFire: Defense</b> · <i>Solo</i><br><sub>Auto-battler / roguelite</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://store.steampowered.com/app/3817640/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3817640/4a485bbdaadd02060e5ceeb214c68f6ab263c486/header.jpg" width="100%" /></a><br>
